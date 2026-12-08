@@ -224,10 +224,10 @@ with fc4:
         "Engagement", ["All", "Active", "Inactive"], key="f_act", label_visibility="collapsed"
     )
 with fc5:
-    if st.button("↺ Reset", use_container_width=True):
+    def reset_filters():
         for key in ["f_geo", "f_age", "f_bal", "f_act"]:
             st.session_state[key] = "All"
-        st.rerun()
+    st.button("↺ Reset", on_click=reset_filters, use_container_width=True)
 
 # Apply filters
 filtered_df = df.copy()
