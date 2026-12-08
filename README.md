@@ -10,8 +10,8 @@ Built as Project 2 of the Unified Mentor machine learning and data analytics int
 
 | | |
 |---|---|
-| **Live dashboard** | [european-bank-churn-analytics.streamlit.app](https://european-bank-churn-analytics.streamlit.app/) |
-| **Research paper** | [docs/European_Bank_Churn_Research_Paper.pdf](docs/European_Bank_Churn_Research_Paper.pdf) |
+| **Live dashboard** | [european-bank-churn-analytics.streamlit.app](https://eurobank-churn-studio.streamlit.app/) |
+| **Research paper** | ([docs/European_Bank_Churn_Research_Paper.pdf](https://doi.org/10.6084/m9.figshare.35252839)) |
 | **Executive summary** | [docs/Executive_Summary.md](docs/Executive_Summary.md) |
 
 ![Dashboard Overview](docs/images/dashboard-overview.png)
