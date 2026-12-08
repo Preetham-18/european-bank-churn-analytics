@@ -95,7 +95,11 @@ european-bank-churn-analytics/
 ├── docs/
 │   ├── Executive_Summary.md           # Stakeholder policy & retention brief
 │   ├── European_Bank_Churn_Research_Paper.pdf
-│   └── images/                        # Dashboard screenshots used in this README
+│   └── images/
+│       ├── dashboard-overview.png     # Full dashboard hero screenshot
+│       ├── regional-map.png           # Europe choropleth & risk engine
+│       ├── cohort-matrix.png          # Sunburst & Age x Country heatmap
+│       └── roi-simulator.png          # High-value ROI simulator & scatter
 ├── src/
 │   ├── data_processor.py              # Ingestion, validation & 5-dimension segmentation
 │   └── kpi_engine.py                  # Core KPIs, segment summaries & deposit risk
